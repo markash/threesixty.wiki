@@ -6,6 +6,7 @@
 To run the ThreeSixty web application the following Java command should be executed
 
 **Unix**
+
     java -jar target/threesixty-*.jar --spring.profiles.active=prod --server.port=$PORT --spring.data.mongodb.uri=$MONGOLAB_URI --threesixty.mailing.key=$SENDGRID_API
 
 **spring.profiles.active** Enables the production profile within the web application
