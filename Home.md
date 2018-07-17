@@ -2,7 +2,7 @@
 ### Design
 ***
 
-To be completed soon
+ThreeSixty utilizes Spring Boot 1.5.x framework for application services and Vaadin 8.4.x for the user interface running against a MongoDB database. The SendGrid service is used to send emails within the application to employees at certain points in the assessment workflow.
 
 ### Demonstration
 ***
@@ -28,6 +28,10 @@ To run the ThreeSixty web application the following Java command should be execu
 
 **threesixty.mailing.key** The Send Grid mailing API key to be used by the application
 
+### Example
+***
+
+The previous 0.1.0 version that is hosted on Heroku is available in the dist folder of the *vaadin-8* branch of the project on GitHub as well as the current *0.2.0.alpha* version that is under development. Within the dist folder is also an example *run.cmd* file run the application with the commandline properties to connect to MongoDB and SendGrid.
 
 ### User interface
 ***
